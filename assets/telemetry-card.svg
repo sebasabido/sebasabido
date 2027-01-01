@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 175" width="100%" role="img" aria-label="SebasSABIDO engineering and sim racing focus areas">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0b0f17"/>
+    </linearGradient>
+    <linearGradient id="barProgress" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="65%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .hdr {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      fill: #f8fafc;
+    }
+    .item {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 13.5px;
+      fill: #cbd5e1;
+    }
+    .muted {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+      fill: #94a3b8;
+    }
+    .pulseDot {
+      animation: pulse 1.8s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+
+  <!-- Left Card: Hardware & Embedded -->
+  <rect x="2" y="2" width="414" height="171" rx="12" fill="url(#cardBg)" stroke="#30363d" stroke-width="1.3"/>
+  <circle class="pulseDot" cx="24" cy="26" r="5" fill="#22c55e"/>
+  <text x="38" y="30" class="hdr">HARDWARE &amp; FIRMWARE</text>
+  <text x="394" y="30" text-anchor="end" class="muted">LIVE</text>
+  <line x1="18" y1="44" x2="398" y2="44" stroke="#1e293b" stroke-width="1"/>
+
+  <text x="22" y="68" class="item">▸ Logitech G29 → standalone USB conversions</text>
+  <text x="22" y="92" class="item">▸ ATmega32U4 (Pro Micro / Leonardo) HID</text>
+  <text x="22" y="116" class="item">▸ SPI shift registers &amp; 10-LED SimHub telemetry</text>
+  <text x="22" y="140" class="item">▸ Direct Drive Quick Release mods (MOZA / Simube)</text>
+
+  <rect x="22" y="152" width="372" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="22" y="152" width="220" height="5" rx="2.5" fill="url(#barProgress)">
+    <animate attributeName="width" values="105;372;105" keyTimes="0;0.55;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Right Card: Web & Sim Racing Apps -->
+  <rect x="434" y="2" width="414" height="171" rx="12" fill="url(#cardBg)" stroke="#30363d" stroke-width="1.3"/>
+  <circle class="pulseDot" cx="456" cy="26" r="5" fill="#38bdf8"/>
+  <text x="470" y="30" class="hdr">WEB &amp; SIMRACING APPS</text>
+  <text x="826" y="30" text-anchor="end" class="muted">ONLINE</text>
+  <line x1="450" y1="44" x2="830" y2="44" stroke="#1e293b" stroke-width="1"/>
+
+  <text x="454" y="68" class="item">▸ F1 Setup sharing web app (Las clases de Sebas)</text>
+  <text x="454" y="92" class="item">▸ JavaScript, HTML5 &amp; CSS3 responsive UIs</text>
+  <text x="454" y="116" class="item">▸ Supabase &amp; PostgreSQL community backends</text>
+  <text x="454" y="140" class="item">▸ Open-source docs, .shdp packs &amp; wiring guides</text>
+
+  <rect x="454" y="152" width="372" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="454" y="152" width="115" height="5" rx="2.5" fill="#38bdf8">
+    <animate attributeName="x" values="454;711;454" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.8s" repeatCount="indefinite"/>
+  </rect>
+</svg>
