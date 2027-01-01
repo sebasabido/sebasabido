@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 64" width="100%" role="img" aria-label="SebasSABIDO animated footer">
+  <defs>
+    <linearGradient id="footWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#ef4444" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .footTxt {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+      fill: #64748b;
+      letter-spacing: 1.5px;
+    }
+    .pulseWave {
+      stroke-dasharray: 180 70;
+      animation: moveWave 4s linear infinite;
+    }
+    @keyframes moveWave {
+      from { stroke-dashoffset: 250; }
+      to { stroke-dashoffset: 0; }
+    }
+  </style>
+  <path class="pulseWave" d="M 10 24 Q 110 6 212 24 T 425 24 T 638 24 T 840 24"
+        fill="none" stroke="url(#footWave)" stroke-width="2" stroke-linecap="round"/>
+  <text x="425" y="50" text-anchor="middle" class="footTxt">BUILT FOR SIM RACING • OPEN-SOURCE HARDWARE &amp; WEB TOOLS</text>
+</svg>
