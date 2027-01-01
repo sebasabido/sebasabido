@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 220" width="100%" role="img" aria-label="SebasSABIDO animated sim racing telemetry banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#160d12"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#e5e7eb"/>
+      <stop offset="100%" stop-color="#ff4d4d"/>
+    </linearGradient>
+    <linearGradient id="traceRed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#ef4444" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="traceCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#22c55e" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.1"/>
+    </linearGradient>
+    <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#1f2937" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 44px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+    }
+    .subtitle {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 14.5px;
+      fill: #cbd5e1;
+      letter-spacing: 0.4px;
+    }
+    .badgeText {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+      fill: #94a3b8;
+      letter-spacing: 1.4px;
+    }
+    .cursor {
+      animation: blinkCursor 1s steps(2, start) infinite;
+    }
+    .trace1 {
+      stroke-dasharray: 220 90;
+      animation: flowDash 4.2s linear infinite;
+    }
+    .trace2 {
+      stroke-dasharray: 160 120;
+      animation: flowDashRev 5.5s linear infinite;
+    }
+    .led-p1 { animation: ledPair1 3.6s ease-in-out infinite; }
+    .led-p2 { animation: ledPair2 3.6s ease-in-out infinite; }
+    .led-p3 { animation: ledPair3 3.6s ease-in-out infinite; }
+    .led-p4 { animation: ledPair4 3.6s ease-in-out infinite; }
+    .led-p5 { animation: ledPair5 3.6s ease-in-out infinite; }
+
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes flowDash {
+      from { stroke-dashoffset: 310; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes flowDashRev {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 280; }
+    }
+    @keyframes ledPair1 {
+      0%, 6% { opacity: 0.18; }
+      10%, 62% { opacity: 1; }
+      66%, 72% { opacity: 0.2; }
+      76%, 82% { opacity: 1; }
+      86%, 92% { opacity: 0.2; }
+      96%, 100% { opacity: 0.18; }
+    }
+    @keyframes ledPair2 {
+      0%, 16% { opacity: 0.18; }
+      20%, 62% { opacity: 1; }
+      66%, 72% { opacity: 0.2; }
+      76%, 82% { opacity: 1; }
+      86%, 92% { opacity: 0.2; }
+      96%, 100% { opacity: 0.18; }
+    }
+    @keyframes ledPair3 {
+      0%, 26% { opacity: 0.18; }
+      30%, 62% { opacity: 1; }
+      66%, 72% { opacity: 0.2; }
+      76%, 82% { opacity: 1; }
+      86%, 92% { opacity: 0.2; }
+      96%, 100% { opacity: 0.18; }
+    }
+    @keyframes ledPair4 {
+      0%, 36% { opacity: 0.18; }
+      40%, 62% { opacity: 1; }
+      66%, 72% { opacity: 0.2; }
+      76%, 82% { opacity: 1; }
+      86%, 92% { opacity: 0.2; }
+      96%, 100% { opacity: 0.18; }
+    }
+    @keyframes ledPair5 {
+      0%, 46% { opacity: 0.18; }
+      50%, 62% { opacity: 1; }
+      66%, 72% { opacity: 0.2; }
+      76%, 82% { opacity: 1; }
+      86%, 92% { opacity: 0.2; }
+      96%, 100% { opacity: 0.18; }
+    }
+  </style>
+
+  <!-- Card background + telemetry grid -->
+  <rect x="2" y="2" width="846" height="216" rx="16" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="2" y="2" width="846" height="216" rx="16" fill="url(#grid)" opacity="0.65"/>
+
+  <!-- Racing corner accents -->
+  <path d="M 2 34 L 2 18 Q 2 2 18 2 L 54 2" fill="none" stroke="#ef4444" stroke-width="2.5"/>
+  <path d="M 848 186 L 848 202 Q 848 218 832 218 L 796 218" fill="none" stroke="#ef4444" stroke-width="2.5"/>
+
+  <!-- Top G29 10-LED symmetrical rev bar -->
+  <rect x="268" y="24" width="314" height="24" rx="12" fill="#090d14" stroke="#263042" stroke-width="1.2"/>
+  <g filter="url(#glowSoft)">
+    <!-- Left 1..5 -->
+    <circle class="led-p1" cx="294" cy="36" r="5.5" fill="#22c55e"/>
+    <circle class="led-p2" cx="324" cy="36" r="5.5" fill="#22c55e"/>
+    <circle class="led-p3" cx="354" cy="36" r="5.5" fill="#f59e0b"/>
+    <circle class="led-p4" cx="384" cy="36" r="5.5" fill="#fb923c"/>
+    <circle class="led-p5" cx="412" cy="36" r="5.5" fill="#ef4444"/>
+    <!-- Right 6..10 -->
+    <circle class="led-p5" cx="438" cy="36" r="5.5" fill="#ef4444"/>
+    <circle class="led-p4" cx="466" cy="36" r="5.5" fill="#fb923c"/>
+    <circle class="led-p3" cx="496" cy="36" r="5.5" fill="#f59e0b"/>
+    <circle class="led-p2" cx="526" cy="36" r="5.5" fill="#22c55e"/>
+    <circle class="led-p1" cx="556" cy="36" r="5.5" fill="#22c55e"/>
+  </g>
+
+  <text x="425" y="68" text-anchor="middle" class="badgeText">SIMRACING HARDWARE • EMBEDDED • WEB DEV</text>
+
+  <!-- Main Heading -->
+  <text x="425" y="118" text-anchor="middle" class="title" fill="url(#titleGrad)">SebasSABIDO</text>
+
+  <!-- Animated Tagline -->
+  <text x="425" y="150" text-anchor="middle" class="subtitle">
+    Building USB wheel mods, SimHub devices &amp; sim racing web tools <tspan class="cursor" fill="#ef4444">▌</tspan>
+  </text>
+
+  <!-- Bottom animated telemetry wave traces -->
+  <path class="trace2" d="M 24 192 C 110 176, 170 202, 260 188 C 350 174, 410 198, 500 185 C 590 172, 680 198, 826 184"
+        fill="none" stroke="url(#traceCyan)" stroke-width="2" stroke-linecap="round"/>
+  <path class="trace1" d="M 24 196 C 120 208, 210 172, 310 194 C 410 212, 480 170, 580 192 C 670 206, 750 178, 826 192"
+        fill="none" stroke="url(#traceRed)" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
